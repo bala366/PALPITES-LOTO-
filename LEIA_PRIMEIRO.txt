@@ -1,0 +1,30 @@
+CENTRAL DE LOTERIAS - PROJETO APK PARA GITHUB
+
+POR QUE ESTA VERSAO E DIFERENTE
+O GitHub exige que o workflow esteja exatamente em:
+.github/workflows/build-apk.yml
+
+O problema do envio pelo navegador é que, dependendo de como os arquivos são
+selecionados no Windows, as pastas .github e app podem não ser enviadas.
+
+POR ISSO ESTA PASTA TEM:
+1. VERIFICAR_ESTRUTURA.bat
+   Confere se todos os arquivos importantes existem.
+
+2. SUBIR_PARA_GITHUB.bat
+   Envia a pasta inteira pelo Git, inclusive .github e app.
+   Isso evita selecionar arquivos manualmente no navegador.
+
+PASSO A PASSO
+1. Extraia a pasta CENTRAL_LOTERIAS_GITHUB_APK_CORRETO.
+2. Execute VERIFICAR_ESTRUTURA.bat.
+3. Se aparecer ESTRUTURA COMPLETA, execute SUBIR_PARA_GITHUB.bat.
+4. Cole a URL .git do seu repositório.
+5. Depois abra o repositório no GitHub.
+6. Vá em Actions.
+7. Deve aparecer: COMPILAR APK CENTRAL LOTERIAS.
+8. Clique em Run workflow.
+9. Ao terminar, baixe o Artifact CENTRAL_LOTERIAS_APK.
+
+O APK será compilado como:
+app/build/outputs/apk/debug/app-debug.apk
